@@ -119,10 +119,10 @@ You can modify prices directly in the Python file.
 
 ##  -- Future Improvements (Optional for College Projects)
 
--   Add database (SQLite) to store records\
--   Generate PDF of bill\
--   Add more stationery items\
--   Include a login page\
+-   Add database (SQLite) to store records
+-   Generate PDF of bill
+-   Add more stationery items
+-   Include a login page
 -   Add theme customization
 
 ------------------------------------------------------------------------
